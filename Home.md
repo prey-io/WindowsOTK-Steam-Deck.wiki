@@ -7,7 +7,7 @@ After trying to find a work around I found no answers and decided to make a guid
 This tutorial will teach you how to change the on-screen-keyboard brought up by pressing the "steam" + "x" buttons
 
 ## Step 1
-First I would recommend changing your OSK to the touch keyboard, you can find a quick guide over at [ baldsealion's Steamdeck Ultimate Windows11 Guide](Replace On-Screen Keyboard with Touch Keyboard)
+First I would recommend changing your OSK to the touch keyboard, you can find a quick guide over at [baldsealion's Steamdeck Ultimate Windows11 Guide](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki/1.2-Windows-OS-Tweaks#replace-on-screen-keyboard-with-touch-keyboard)
 
 ## Step 2
 Next you want to make a controller config for a steam game, this will replace the guide button chord config, if you want a base config to use, [here you go](https://github.com/prey-io/WindowsOTK-Steam-Deck/archive/refs/heads/main.zip)
