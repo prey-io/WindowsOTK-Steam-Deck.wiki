@@ -18,4 +18,7 @@ Next you want to make a controller config for a steam game, this will replace th
 Apply this config to a game so you can edit, an easy way of doing this is adding Notepad as a non-steam game, then clicking "Controller Layout" and changing any command on it, this should then create a file in the steam directory that we can use later
 
 ### Step 4
-Type "Steam" in Windows Search, Right Click and "Open File Location" this should bring you to a Shortcut for steam in Start Menu folder, Right click this shortcut and again click "Open File Location" From here we want to click into "steamapps" -> "common" -> "Steam Controller Configs" then open the folders in here until you reach a folder named "notepad" open this folder and replace "controller_neptune.vdf" with the base folder i mentioned above
+Type "Steam" in Windows Search, Right Click and "Open File Location" this should bring you to a Shortcut for steam in Start Menu folder, Right click this shortcut and again click "Open File Location" From here we want to click into "steamapps" -> "common" -> "Steam Controller Configs" then open the folder with your profile id -> "config" you should then find a folder named "notepad" open this folder and replace "controller_neptune.vdf" with the base config i have provided above.
+
+### Step 5
+Open up steam and click
